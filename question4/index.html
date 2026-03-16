@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Invocations & Instances Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Function Tracker</h1>
+        <p class="subtitle">Track invocations and instances</p>
+
+        <div class="stats">
+            <div class="stat-box">
+                <h3>Total Invocations</h3>
+                <div class="stat-value" id="invocations">0</div>
+            </div>
+            <div class="stat-box">
+                <h3>Total Instances</h3>
+                <div class="stat-value" id="instances">0</div>
+            </div>
+        </div>
+
+        <div class="button-group">
+            <button id="invokeBtn" class="btn btn-primary">Invoke Function</button>
+            <button id="createInstanceBtn" class="btn btn-success">Create New Instance</button>
+            <button id="resetBtn" class="btn btn-danger">Reset All</button>
+        </div>
+
+        <div class="output">
+            <h3>Call History:</h3>
+            <div id="history"></div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
